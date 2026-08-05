@@ -1,0 +1,16 @@
+---
+base_packages:
+  - curl
+  - gnupg
+  - ca-certificates
+  - apt-transport-https
+  - lsb-release
+docker_packages:
+  - docker-ce
+  - docker-ce-cli
+  - containerd.io
+  - docker-buildx-plugin
+  - docker-compose-plugin
+debian_codename: "bookworm"
+
+cloudflare_tunnel_token: "eyJhIjoiNGRkNTMzNTdlNWRkMmMxZjg4YjUwZjFmZTllYWMyNzQiLCJ0IjoiZGQxYTNiNmMtMmQ5OS00ZTFiLThkYzMtY2FjNDMxYjc0NTcwIiwicyI6IlpqTTFaamhqWVdJdFpqZzFaQzAwWVRsaExXSTJNamt0TmpSaFlURmpOemhoTkRFeSJ9"
