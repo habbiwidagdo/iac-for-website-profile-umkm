@@ -1,0 +1,2739 @@
+[90mTue, 28 Jul 2026 10:31:21 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:31:21 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:31:44 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:31:44 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:31:48 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:31:48 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 10:31:48 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:31:48 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:31:48 >>>>>>>>>> REQUEST:
+GET //cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Accept-Encoding: gzip
+
+2026/07/28 10:31:48 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/nextid'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:31:45 GMT
+Expires: Tue, 28 Jul 2026 03:31:45 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+2026/07/28 10:31:48 >>>>>>>>>> REQUEST:
+GET //cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Accept-Encoding: gzip
+
+2026/07/28 10:31:48 >>>>>>>>>> REQUEST:
+POST //nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 523
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=keyctl%3D1%2Cnesting%3D1&hostname=gitlab-runner-host&memory=2048&net0=ip%3D10.6.4.22%2F27%2Cgw%3D10.6.4.33%2Cname%3Deth0%2Cbridge%3Dvmbr0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-zfs%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 10:31:48 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/nextid'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:31:45 GMT
+Expires: Tue, 28 Jul 2026 03:31:45 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+2026/07/28 10:31:48 >>>>>>>>>> REQUEST:
+POST //nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 520
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1%2Ckeyctl%3D1&hostname=production-host&memory=2048&net0=ip%3D10.6.4.21%2F27%2Cname%3Deth0%2Cbridge%3Dvmbr0%2Cgw%3D10.6.4.33&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-zfs%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 10:31:48 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/cloud1/lxc'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:31:45 GMT
+Expires: Tue, 28 Jul 2026 03:31:45 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+2026/07/28 10:31:48 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/cloud1/lxc'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:31:45 GMT
+Expires: Tue, 28 Jul 2026 03:31:45 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+[90mTue, 28 Jul 2026 10:41:38 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:41:38 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:41:45 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:41:45 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:41:48 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:41:48 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 10:41:48 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:41:48 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:41:48 >>>>>>>>>> REQUEST:
+GET //cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Accept-Encoding: gzip
+
+2026/07/28 10:41:49 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/nextid'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:41:47 GMT
+Expires: Tue, 28 Jul 2026 03:41:47 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+2026/07/28 10:41:49 >>>>>>>>>> REQUEST:
+GET //cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Accept-Encoding: gzip
+
+2026/07/28 10:41:49 >>>>>>>>>> REQUEST:
+POST //nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 520
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=keyctl%3D1%2Cnesting%3D1&hostname=production-host&memory=2048&net0=gw%3D10.6.4.33%2Cbridge%3Dvmbr0%2Cname%3Deth0%2Cip%3D10.6.4.21%2F27&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 10:41:50 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/nextid'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:41:47 GMT
+Expires: Tue, 28 Jul 2026 03:41:47 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+2026/07/28 10:41:50 >>>>>>>>>> REQUEST:
+POST //nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 523
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=keyctl%3D1%2Cnesting%3D1&hostname=gitlab-runner-host&memory=2048&net0=bridge%3Dvmbr0%2Cgw%3D10.6.4.33%2Cname%3Deth0%2Cip%3D10.6.4.22%2F27&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 10:41:50 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/cloud1/lxc'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:41:47 GMT
+Expires: Tue, 28 Jul 2026 03:41:47 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+2026/07/28 10:41:50 <<<<<<<<<< RESULT:
+HTTP/1.1 501 no such file '/cloud1/lxc'
+Connection: close
+Cache-Control: max-age=0
+Date: Tue, 28 Jul 2026 03:41:47 GMT
+Expires: Tue, 28 Jul 2026 03:41:47 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+[90mTue, 28 Jul 2026 10:46:16 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:46:16 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:46:23 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:46:23 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:46:25 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:46:25 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 10:46:25 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:46:25 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:46:25 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Accept-Encoding: gzip
+
+2026/07/28 10:46:26 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:46:23 GMT
+Expires: Tue, 28 Jul 2026 03:46:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"103"}
+2026/07/28 10:46:26 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid?vmid=104 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Accept-Encoding: gzip
+
+2026/07/28 10:46:26 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 523
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1%2Ckeyctl%3D1&hostname=gitlab-runner-host&memory=2048&net0=name%3Deth0%2Cip%3D10.6.4.22%2F27%2Cgw%3D10.6.4.33%2Cbridge%3Dvmbr0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 10:46:26 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:46:23 GMT
+Expires: Tue, 28 Jul 2026 03:46:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"104"}
+2026/07/28 10:46:26 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 520
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=f991bc08-6e30-4e17-80c4-3b9247190d73
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=keyctl%3D1%2Cnesting%3D1&hostname=production-host&memory=2048&net0=ip%3D10.6.4.21%2F27%2Cbridge%3Dvmbr0%2Cname%3Deth0%2Cgw%3D10.6.4.33&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 10:46:26 <<<<<<<<<< RESULT:
+HTTP/1.1 403 Permission check failed
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:46:23 GMT
+Expires: Tue, 28 Jul 2026 03:46:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:46:26 <<<<<<<<<< RESULT:
+HTTP/1.1 403 Permission check failed
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:46:23 GMT
+Expires: Tue, 28 Jul 2026 03:46:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+[90mTue, 28 Jul 2026 10:51:05 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:51:05 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:51:09 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:51:09 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:51:11 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:51:11 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 10:51:11 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:51:11 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:51:11 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:51:11 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:51:08 GMT
+Expires: Tue, 28 Jul 2026 03:51:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"103"}
+2026/07/28 10:51:11 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid?vmid=104 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:51:11 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 520
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1%2Ckeyctl%3D1&hostname=production-host&memory=2048&net0=bridge%3Dvmbr0%2Cname%3Deth0%2Cip%3D10.6.4.21%2F27%2Cgw%3D10.6.4.33&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 10:51:11 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:51:08 GMT
+Expires: Tue, 28 Jul 2026 03:51:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"104"}
+2026/07/28 10:51:11 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 523
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1%2Ckeyctl%3D1&hostname=gitlab-runner-host&memory=2048&net0=ip%3D10.6.4.22%2F27%2Cgw%3D10.6.4.33%2Cname%3Deth0%2Cbridge%3Dvmbr0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 10:51:11 <<<<<<<<<< RESULT:
+HTTP/1.1 403 Permission check failed (changing feature flags (except nesting) is only allowed for root@pam)
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:51:08 GMT
+Expires: Tue, 28 Jul 2026 03:51:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:51:11 <<<<<<<<<< RESULT:
+HTTP/1.1 403 Permission check failed (changing feature flags (except nesting) is only allowed for root@pam)
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:51:08 GMT
+Expires: Tue, 28 Jul 2026 03:51:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+[90mTue, 28 Jul 2026 10:52:40 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:52:40 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:52:46 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:52:46 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 10:52:46 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:52:46 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:52:46 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:52:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:52:43 GMT
+Expires: Tue, 28 Jul 2026 03:52:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"103"}
+2026/07/28 10:52:46 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid?vmid=104 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:52:46 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 523
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1%2Ckeyctl%3D1&hostname=gitlab-runner-host&memory=2048&net0=bridge%3Dvmbr0%2Cgw%3D10.6.4.33%2Cip%3D10.6.4.22%2F27%2Cname%3Deth0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 10:52:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:52:43 GMT
+Expires: Tue, 28 Jul 2026 03:52:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"104"}
+2026/07/28 10:52:46 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 520
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1%2Ckeyctl%3D1&hostname=production-host&memory=2048&net0=name%3Deth0%2Cgw%3D10.6.4.33%2Cip%3D10.6.4.21%2F27%2Cbridge%3Dvmbr0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 10:52:46 <<<<<<<<<< RESULT:
+HTTP/1.1 403 Permission check failed (changing feature flags (except nesting) is only allowed for root@pam)
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:52:43 GMT
+Expires: Tue, 28 Jul 2026 03:52:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:52:46 <<<<<<<<<< RESULT:
+HTTP/1.1 403 Permission check failed (changing feature flags (except nesting) is only allowed for root@pam)
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:52:44 GMT
+Expires: Tue, 28 Jul 2026 03:52:44 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+[90mTue, 28 Jul 2026 10:56:37 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:56:37 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:56:43 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:56:43 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 10:56:45 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 10:56:45 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 10:56:45 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:56:45 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 10:56:45 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:45 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:43 GMT
+Expires: Tue, 28 Jul 2026 03:56:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"103"}
+2026/07/28 10:56:45 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 507
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1&hostname=production-host&memory=2048&net0=bridge%3Dvmbr0%2Cgw%3D10.6.4.33%2Cip%3D10.6.4.21%2F27%2Cname%3Deth0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 10:56:45 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid?vmid=104 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:43 GMT
+Expires: Tue, 28 Jul 2026 03:56:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"104"}
+2026/07/28 10:56:46 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 510
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1&hostname=gitlab-runner-host&memory=2048&net0=bridge%3Dvmbr0%2Cgw%3D10.6.4.33%2Cip%3D10.6.4.22%2F27%2Cname%3Deth0&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 10:56:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 77
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:43 GMT
+Expires: Tue, 28 Jul 2026 03:56:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:"}
+2026/07/28 10:56:46 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:43 GMT
+Expires: Tue, 28 Jul 2026 03:56:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"pid":2305110,"type":"vzcreate","id":"111","tokenid":"root","node":"cloud1","user":"root@pam","status":"running","upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","starttime":1785211003,"pstart":1037532519}}
+2026/07/28 10:56:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 77
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:43 GMT
+Expires: Tue, 28 Jul 2026 03:56:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:"}
+2026/07/28 10:56:46 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:43 GMT
+Expires: Tue, 28 Jul 2026 03:56:43 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","starttime":1785211003,"pstart":1037532521,"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","node":"cloud1","tokenid":"root","type":"vzcreate","pid":2305111,"id":"110"}}
+2026/07/28 10:56:48 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:48 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:45 GMT
+Expires: Tue, 28 Jul 2026 03:56:45 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"vzcreate","pid":2305110,"id":"111","node":"cloud1","tokenid":"root","status":"running","user":"root@pam","pstart":1037532519,"starttime":1785211003,"upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:"}}
+2026/07/28 10:56:48 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:48 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:45 GMT
+Expires: Tue, 28 Jul 2026 03:56:45 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","starttime":1785211003,"pstart":1037532521,"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","type":"vzcreate","pid":2305111,"id":"110","node":"cloud1","tokenid":"root"}}
+2026/07/28 10:56:50 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:50 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:47 GMT
+Expires: Tue, 28 Jul 2026 03:56:47 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"vzcreate","pid":2305110,"id":"111","node":"cloud1","tokenid":"root","user":"root@pam","status":"running","pstart":1037532519,"starttime":1785211003,"upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:"}}
+2026/07/28 10:56:50 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:50 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:47 GMT
+Expires: Tue, 28 Jul 2026 03:56:47 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","pid":2305111,"type":"vzcreate","id":"110","user":"root@pam","status":"running","upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","pstart":1037532521,"starttime":1785211003}}
+2026/07/28 10:56:52 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:52 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:49 GMT
+Expires: Tue, 28 Jul 2026 03:56:49 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"starttime":1785211003,"pstart":1037532519,"upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","status":"running","user":"root@pam","node":"cloud1","tokenid":"root","id":"111","type":"vzcreate","pid":2305110}}
+2026/07/28 10:56:52 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:52 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:49 GMT
+Expires: Tue, 28 Jul 2026 03:56:49 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","starttime":1785211003,"pstart":1037532521,"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","node":"cloud1","tokenid":"root","type":"vzcreate","pid":2305111,"id":"110"}}
+2026/07/28 10:56:54 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:54 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:51 GMT
+Expires: Tue, 28 Jul 2026 03:56:51 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"111","pid":2305110,"type":"vzcreate","tokenid":"root","node":"cloud1","upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","pstart":1037532519,"starttime":1785211003,"status":"running","user":"root@pam"}}
+2026/07/28 10:56:54 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:54 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:51 GMT
+Expires: Tue, 28 Jul 2026 03:56:51 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","starttime":1785211003,"pstart":1037532521,"status":"running","user":"root@pam","id":"110","pid":2305111,"type":"vzcreate","tokenid":"root","node":"cloud1"}}
+2026/07/28 10:56:56 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:56 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:53 GMT
+Expires: Tue, 28 Jul 2026 03:56:53 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","pid":2305110,"type":"vzcreate","id":"111","status":"running","user":"root@pam","upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","pstart":1037532519,"starttime":1785211003}}
+2026/07/28 10:56:56 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:56 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:53 GMT
+Expires: Tue, 28 Jul 2026 03:56:53 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","pid":2305111,"type":"vzcreate","tokenid":"root","node":"cloud1","upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","pstart":1037532521,"starttime":1785211003,"status":"running","user":"root@pam"}}
+2026/07/28 10:56:58 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:58 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:55 GMT
+Expires: Tue, 28 Jul 2026 03:56:55 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"starttime":1785211003,"pstart":1037532519,"upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","user":"root@pam","status":"running","node":"cloud1","tokenid":"root","id":"111","type":"vzcreate","pid":2305110}}
+2026/07/28 10:56:58 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:56:58 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:55 GMT
+Expires: Tue, 28 Jul 2026 03:56:55 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"node":"cloud1","tokenid":"root","type":"vzcreate","pid":2305111,"id":"110","status":"running","user":"root@pam","pstart":1037532521,"starttime":1785211003,"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:"}}
+2026/07/28 10:57:00 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:00 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:57 GMT
+Expires: Tue, 28 Jul 2026 03:56:57 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","starttime":1785211003,"pstart":1037532519,"upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","type":"vzcreate","pid":2305110,"id":"111","node":"cloud1","tokenid":"root"}}
+2026/07/28 10:57:00 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:00 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:57 GMT
+Expires: Tue, 28 Jul 2026 03:56:57 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","type":"vzcreate","pid":2305111,"node":"cloud1","tokenid":"root","pstart":1037532521,"starttime":1785211003,"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","user":"root@pam","status":"running"}}
+2026/07/28 10:57:02 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:02 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:59 GMT
+Expires: Tue, 28 Jul 2026 03:56:59 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","id":"111","pid":2305110,"type":"vzcreate","upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","starttime":1785211003,"pstart":1037532519,"user":"root@pam","status":"running"}}
+2026/07/28 10:57:02 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:02 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:56:59 GMT
+Expires: Tue, 28 Jul 2026 03:56:59 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"vzcreate","pid":2305111,"id":"110","node":"cloud1","tokenid":"root","user":"root@pam","status":"running","starttime":1785211003,"pstart":1037532521,"upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:"}}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 260
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:01 GMT
+Expires: Tue, 28 Jul 2026 03:57:01 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","id":"111","pid":2305110,"exitstatus":"OK","pstart":1037532519,"status":"stopped","node":"cloud1","type":"vzcreate","upid":"UPID:cloud1:00232C56:3DD77D67:6A68287B:vzcreate:111:root@pam!root:","starttime":1785211003,"user":"root@pam"}}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1443
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:01 GMT
+Expires: Tue, 28 Jul 2026 03:57:01 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"name":"buoy-proxy","disk":0,"maxdisk":53687091200,"diskwrite":64444338176,"maxcpu":4,"netin":448878032,"vmid":100,"mem":3426269640,"cpu":0.0123652813033738,"diskread":133999588,"netout":1501122,"template":0,"node":"cloud1","type":"qemu","maxmem":4294967296,"uptime":10196453,"id":"qemu/100","status":"running"},{"name":"buoy-app","disk":0,"diskwrite":62951419904,"maxdisk":53687091200,"mem":1404933070,"maxcpu":8,"netin":64,"vmid":101,"cpu":0.00787983612469902,"diskread":194157748,"netout":0,"template":0,"node":"cloud1","type":"qemu","maxmem":2147483648,"id":"qemu/101","uptime":10194634,"status":"running"},{"diskread":702832640,"cpu":0,"netout":3185,"template":0,"pool":"eksperimen","node":"cloud1","type":"lxc","maxmem":1073741824,"uptime":7085120,"id":"lxc/102","status":"running","name":"testing-server","disk":640307200,"maxdisk":8350298112,"diskwrite":3235594240,"maxcpu":1,"netin":312963365,"vmid":102,"mem":50814976},{"disk":0,"name":"production-host","vmid":110,"maxcpu":2,"netin":0,"mem":0,"maxdisk":8589934592,"diskwrite":0,"maxmem":2147483648,"type":"lxc","node":"cloud1","diskread":0,"netout":0,"cpu":0,"template":0,"status":"stopped","id":"lxc/110","uptime":0},{"node":"cloud1","type":"lxc","maxmem":2147483648,"diskread":0,"cpu":0,"netout":0,"template":0,"status":"stopped","id":"lxc/111","uptime":0,"name":"gitlab-runner-host","disk":0,"maxcpu":2,"netin":0,"vmid":111,"mem":0,"maxdisk":8589934592,"diskwrite":0}]}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/111/config HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 432
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:01 GMT
+Expires: Tue, 28 Jul 2026 03:57:01 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"cmode":"tty","swap":512,"features":"nesting=1","cpuunits":1024,"unprivileged":1,"memory":2048,"protection":0,"tty":2,"net0":"name=eth0,bridge=vmbr0,gw=10.6.4.33,hwaddr=D6:5A:09:B4:68:99,ip=10.6.4.22/27,type=veth","hostname":"gitlab-runner-host","rootfs":"local-lvm:vm-111-disk-0,size=8G","console":1,"cores":2,"digest":"8b5c145ab0cd620319ebf7ce1d16ec8c531be626","cpulimit":"0","onboot":1,"ostype":"debian","arch":"amd64"}}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:01 GMT
+Expires: Tue, 28 Jul 2026 03:57:01 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:57:04 [DEBUG][GetJsonRetryable] Sleeping for 1 seconds before asking url /cluster/ha/resources/111
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 260
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:02 GMT
+Expires: Tue, 28 Jul 2026 03:57:02 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"user":"root@pam","upid":"UPID:cloud1:00232C57:3DD77D69:6A68287B:vzcreate:110:root@pam!root:","starttime":1785211003,"type":"vzcreate","node":"cloud1","status":"stopped","exitstatus":"OK","pstart":1037532521,"pid":2305111,"id":"110","tokenid":"root"}}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1443
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:02 GMT
+Expires: Tue, 28 Jul 2026 03:57:02 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"diskread":133999588,"cpu":0.0123652813033738,"netout":1501122,"template":0,"node":"cloud1","maxmem":4294967296,"type":"qemu","id":"qemu/100","uptime":10196453,"status":"running","name":"buoy-proxy","disk":0,"diskwrite":64444338176,"maxdisk":53687091200,"mem":3426269640,"netin":448878032,"maxcpu":4,"vmid":100},{"maxcpu":8,"netin":64,"vmid":101,"mem":1404933070,"maxdisk":53687091200,"diskwrite":62951419904,"name":"buoy-app","disk":0,"status":"running","id":"qemu/101","uptime":10194634,"node":"cloud1","type":"qemu","maxmem":2147483648,"template":0,"diskread":194157748,"netout":0,"cpu":0.00787983612469902},{"disk":640307200,"name":"testing-server","maxdisk":8350298112,"diskwrite":3235594240,"vmid":102,"netin":312963365,"maxcpu":1,"mem":50814976,"cpu":0,"diskread":702832640,"netout":3185,"template":0,"type":"lxc","maxmem":1073741824,"node":"cloud1","pool":"eksperimen","id":"lxc/102","uptime":7085120,"status":"running"},{"node":"cloud1","type":"lxc","maxmem":2147483648,"diskread":0,"netout":0,"template":0,"cpu":0,"status":"stopped","id":"lxc/110","uptime":0,"name":"production-host","disk":0,"mem":0,"maxcpu":2,"netin":0,"vmid":110,"diskwrite":0,"maxdisk":8589934592},{"name":"gitlab-runner-host","disk":0,"maxdisk":8589934592,"diskwrite":0,"netin":0,"maxcpu":2,"vmid":111,"mem":0,"diskread":0,"netout":0,"template":0,"cpu":0,"node":"cloud1","maxmem":2147483648,"type":"lxc","id":"lxc/111","uptime":0,"status":"stopped"}]}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/110/config HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 429
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:02 GMT
+Expires: Tue, 28 Jul 2026 03:57:02 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"swap":512,"features":"nesting=1","cmode":"tty","memory":2048,"protection":0,"tty":2,"net0":"name=eth0,bridge=vmbr0,gw=10.6.4.33,hwaddr=7A:47:0A:9F:4C:68,ip=10.6.4.21/27,type=veth","cpuunits":1024,"unprivileged":1,"cpulimit":"0","onboot":1,"ostype":"debian","arch":"amd64","rootfs":"local-lvm:vm-110-disk-0,size=8G","hostname":"production-host","cores":2,"console":1,"digest":"b1ad8685495ab2f4d9c284efffa307c2f78017c2"}}
+2026/07/28 10:57:04 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:04 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:02 GMT
+Expires: Tue, 28 Jul 2026 03:57:02 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:57:04 [DEBUG][GetJsonRetryable] Sleeping for 1 seconds before asking url /cluster/ha/resources/110
+2026/07/28 10:57:05 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:05 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:03 GMT
+Expires: Tue, 28 Jul 2026 03:57:03 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:57:05 [DEBUG][GetJsonRetryable] Sleeping for 2 seconds before asking url /cluster/ha/resources/111
+2026/07/28 10:57:05 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:05 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:03 GMT
+Expires: Tue, 28 Jul 2026 03:57:03 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:57:05 [DEBUG][GetJsonRetryable] Sleeping for 2 seconds before asking url /cluster/ha/resources/110
+2026/07/28 10:57:07 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:07 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:05 GMT
+Expires: Tue, 28 Jul 2026 03:57:05 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:57:07 [DEBUG][GetJsonRetryable] Sleeping for 3 seconds before asking url /cluster/ha/resources/111
+2026/07/28 10:57:07 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:07 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:05 GMT
+Expires: Tue, 28 Jul 2026 03:57:05 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 10:57:07 [DEBUG][GetJsonRetryable] Sleeping for 3 seconds before asking url /cluster/ha/resources/110
+2026/07/28 10:57:10 [DEBUG] Container 111(gitlab-runner-host) has no HA config
+2026/07/28 10:57:10 >>>>>>>>>> REQUEST:
+GET /api2/json/pools HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:10 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 34
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:08 GMT
+Expires: Tue, 28 Jul 2026 03:57:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"poolid":"eksperimen"}]}
+2026/07/28 10:57:10 >>>>>>>>>> REQUEST:
+GET /api2/json/pools/eksperimen HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:10 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 339
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:08 GMT
+Expires: Tue, 28 Jul 2026 03:57:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"members":[{"maxmem":1073741824,"type":"lxc","node":"cloud1","template":0,"diskread":702832640,"netout":3185,"cpu":0.000110035403961743,"status":"running","uptime":7085129,"id":"lxc/102","disk":640307200,"name":"testing-server","vmid":102,"maxcpu":1,"netin":312963805,"mem":50814976,"maxdisk":8350298112,"diskwrite":3235594240}]}}
+2026/07/28 10:57:10 [DEBUG] Container 110(production-host) has no HA config
+2026/07/28 10:57:10 >>>>>>>>>> REQUEST:
+GET /api2/json/pools HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:10 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 34
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:08 GMT
+Expires: Tue, 28 Jul 2026 03:57:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"poolid":"eksperimen"}]}
+2026/07/28 10:57:10 >>>>>>>>>> REQUEST:
+GET /api2/json/pools/eksperimen HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 10:57:10 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 339
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 03:57:08 GMT
+Expires: Tue, 28 Jul 2026 03:57:08 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"members":[{"diskwrite":3235594240,"maxdisk":8350298112,"mem":50814976,"maxcpu":1,"netin":312963805,"vmid":102,"name":"testing-server","disk":640307200,"id":"lxc/102","uptime":7085129,"status":"running","diskread":702832640,"netout":3185,"template":0,"cpu":0.000110035403961743,"node":"cloud1","type":"lxc","maxmem":1073741824}]}}
+[90mTue, 28 Jul 2026 15:04:19 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 15:04:19 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 15:04:19 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:19 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:19 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1222
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:17 GMT
+Expires: Tue, 28 Jul 2026 08:04:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"uptime":10211293,"id":"qemu/100","status":"running","diskread":133999588,"netout":1503138,"cpu":0.0125713753455483,"template":0,"type":"qemu","maxmem":4294967296,"node":"cloud1","maxdisk":53687091200,"diskwrite":64531603456,"vmid":100,"maxcpu":4,"netin":449538144,"mem":3427602332,"disk":0,"name":"buoy-proxy"},{"maxdisk":53687091200,"diskwrite":63038566400,"vmid":101,"netin":64,"maxcpu":8,"mem":1404975109,"disk":0,"name":"buoy-app","id":"qemu/101","uptime":10209474,"status":"running","diskread":194246776,"cpu":0.00773623098187586,"netout":0,"template":0,"type":"qemu","maxmem":2147483648,"node":"cloud1"},{"disk":640970752,"name":"production-host","maxdisk":8350298112,"diskwrite":8110080,"vmid":110,"maxcpu":2,"netin":90890,"mem":25796608,"cpu":0,"diskread":221560832,"netout":2434,"template":0,"maxmem":2147483648,"type":"lxc","node":"cloud1","id":"lxc/110","uptime":2002,"status":"running"},{"diskread":216449024,"cpu":4.94700763586171e-05,"netout":1076,"template":0,"maxmem":2147483648,"type":"lxc","node":"cloud1","id":"lxc/111","uptime":1995,"status":"running","disk":640974848,"name":"gitlab-runner-host","diskwrite":9355264,"maxdisk":8350298112,"mem":25174016,"vmid":111,"maxcpu":2,"netin":89850}]}
+2026/07/28 15:04:19 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/111/config HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:19 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 432
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:17 GMT
+Expires: Tue, 28 Jul 2026 08:04:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"features":"nesting=1","swap":512,"cmode":"tty","onboot":1,"ostype":"debian","cpulimit":"0","arch":"amd64","cores":2,"console":1,"hostname":"gitlab-runner-host","rootfs":"local-lvm:vm-111-disk-0,size=8G","digest":"8b5c145ab0cd620319ebf7ce1d16ec8c531be626","memory":2048,"tty":2,"net0":"name=eth0,bridge=vmbr0,gw=10.6.4.33,hwaddr=D6:5A:09:B4:68:99,ip=10.6.4.22/27,type=veth","protection":0,"cpuunits":1024,"unprivileged":1}}
+2026/07/28 15:04:19 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:19 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1222
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:17 GMT
+Expires: Tue, 28 Jul 2026 08:04:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"disk":0,"name":"buoy-proxy","vmid":100,"netin":449538144,"maxcpu":4,"mem":3427602332,"maxdisk":53687091200,"diskwrite":64531603456,"maxmem":4294967296,"type":"qemu","node":"cloud1","netout":1503138,"diskread":133999588,"cpu":0.0125713753455483,"template":0,"status":"running","id":"qemu/100","uptime":10211293},{"cpu":0.00773623098187586,"diskread":194246776,"netout":0,"template":0,"type":"qemu","maxmem":2147483648,"node":"cloud1","id":"qemu/101","uptime":10209474,"status":"running","disk":0,"name":"buoy-app","diskwrite":63038566400,"maxdisk":53687091200,"mem":1404975109,"vmid":101,"netin":64,"maxcpu":8},{"type":"lxc","maxmem":2147483648,"node":"cloud1","netout":2434,"diskread":221560832,"template":0,"cpu":0,"status":"running","id":"lxc/110","uptime":2002,"disk":640970752,"name":"production-host","mem":25796608,"vmid":110,"maxcpu":2,"netin":90890,"diskwrite":8110080,"maxdisk":8350298112},{"name":"gitlab-runner-host","disk":640974848,"mem":25174016,"netin":89850,"maxcpu":2,"vmid":111,"diskwrite":9355264,"maxdisk":8350298112,"node":"cloud1","maxmem":2147483648,"type":"lxc","diskread":216449024,"template":0,"netout":1076,"cpu":4.94700763586171e-05,"status":"running","id":"lxc/111","uptime":1995}]}
+2026/07/28 15:04:19 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/110/config HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:19 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:17 GMT
+Expires: Tue, 28 Jul 2026 08:04:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:04:19 [DEBUG][GetJsonRetryable] Sleeping for 1 seconds before asking url /cluster/ha/resources/111
+2026/07/28 15:04:19 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 429
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:17 GMT
+Expires: Tue, 28 Jul 2026 08:04:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"console":1,"cores":2,"hostname":"production-host","rootfs":"local-lvm:vm-110-disk-0,size=8G","digest":"b1ad8685495ab2f4d9c284efffa307c2f78017c2","onboot":1,"ostype":"debian","cpulimit":"0","arch":"amd64","cpuunits":1024,"unprivileged":1,"memory":2048,"tty":2,"net0":"name=eth0,bridge=vmbr0,gw=10.6.4.33,hwaddr=7A:47:0A:9F:4C:68,ip=10.6.4.21/27,type=veth","protection":0,"cmode":"tty","features":"nesting=1","swap":512}}
+2026/07/28 15:04:19 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:19 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:17 GMT
+Expires: Tue, 28 Jul 2026 08:04:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:04:19 [DEBUG][GetJsonRetryable] Sleeping for 1 seconds before asking url /cluster/ha/resources/110
+2026/07/28 15:04:20 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:20 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:20 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:18 GMT
+Expires: Tue, 28 Jul 2026 08:04:18 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:04:20 [DEBUG][GetJsonRetryable] Sleeping for 2 seconds before asking url /cluster/ha/resources/110
+2026/07/28 15:04:20 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:18 GMT
+Expires: Tue, 28 Jul 2026 08:04:18 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:04:20 [DEBUG][GetJsonRetryable] Sleeping for 2 seconds before asking url /cluster/ha/resources/111
+2026/07/28 15:04:22 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:22 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:20 GMT
+Expires: Tue, 28 Jul 2026 08:04:20 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:04:22 [DEBUG][GetJsonRetryable] Sleeping for 3 seconds before asking url /cluster/ha/resources/110
+2026/07/28 15:04:22 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:22 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:20 GMT
+Expires: Tue, 28 Jul 2026 08:04:20 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:04:22 [DEBUG][GetJsonRetryable] Sleeping for 3 seconds before asking url /cluster/ha/resources/111
+2026/07/28 15:04:25 [DEBUG] Container 110(production-host) has no HA config
+2026/07/28 15:04:25 >>>>>>>>>> REQUEST:
+GET /api2/json/pools HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:25 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 34
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:23 GMT
+Expires: Tue, 28 Jul 2026 08:04:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"poolid":"eksperimen"}]}
+2026/07/28 15:04:25 >>>>>>>>>> REQUEST:
+GET /api2/json/pools/eksperimen HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:25 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 23
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:23 GMT
+Expires: Tue, 28 Jul 2026 08:04:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"members":[]}}
+2026/07/28 15:04:25 [DEBUG] Container 111(gitlab-runner-host) has no HA config
+2026/07/28 15:04:25 >>>>>>>>>> REQUEST:
+GET /api2/json/pools HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:25 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 34
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:23 GMT
+Expires: Tue, 28 Jul 2026 08:04:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"poolid":"eksperimen"}]}
+2026/07/28 15:04:25 >>>>>>>>>> REQUEST:
+GET /api2/json/pools/eksperimen HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:25 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 23
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:23 GMT
+Expires: Tue, 28 Jul 2026 08:04:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"members":[]}}
+[90mTue, 28 Jul 2026 15:04:26 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 15:04:26 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 15:04:40 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 15:04:40 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 15:04:40 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:40 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:40 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1222
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:38 GMT
+Expires: Tue, 28 Jul 2026 08:04:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"vmid":100,"maxcpu":4,"netin":449539024,"mem":3427602332,"maxdisk":53687091200,"diskwrite":64531603456,"disk":0,"name":"buoy-proxy","status":"running","uptime":10211313,"id":"qemu/100","type":"qemu","maxmem":4294967296,"node":"cloud1","cpu":0.0122951889685907,"diskread":133999588,"netout":1503138,"template":0},{"maxmem":2147483648,"type":"qemu","node":"cloud1","diskread":194246902,"cpu":0.00775131478454632,"netout":0,"template":0,"status":"running","id":"qemu/101","uptime":10209494,"disk":0,"name":"buoy-app","mem":1404975109,"vmid":101,"netin":64,"maxcpu":8,"diskwrite":63038566400,"maxdisk":53687091200},{"netin":91770,"maxcpu":2,"vmid":110,"mem":25923584,"maxdisk":8350298112,"diskwrite":8110080,"name":"production-host","disk":640970752,"status":"running","uptime":2022,"id":"lxc/110","node":"cloud1","type":"lxc","maxmem":2147483648,"diskread":221560832,"template":0,"netout":2434,"cpu":5.48704801232421e-05},{"diskwrite":9355264,"maxdisk":8350298112,"mem":25182208,"vmid":111,"netin":90730,"maxcpu":2,"disk":640974848,"name":"gitlab-runner-host","uptime":2014,"id":"lxc/111","status":"running","netout":1076,"diskread":216449024,"cpu":0,"template":0,"maxmem":2147483648,"type":"lxc","node":"cloud1"}]}
+2026/07/28 15:04:40 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc/111/status/stop HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 0
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:40 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1222
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:38 GMT
+Expires: Tue, 28 Jul 2026 08:04:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"disk":0,"name":"buoy-proxy","maxdisk":53687091200,"diskwrite":64531603456,"vmid":100,"netin":449539024,"maxcpu":4,"mem":3427602332,"diskread":133999588,"cpu":0.0122951889685907,"netout":1503138,"template":0,"maxmem":4294967296,"type":"qemu","node":"cloud1","uptime":10211313,"id":"qemu/100","status":"running"},{"disk":0,"name":"buoy-app","vmid":101,"netin":64,"maxcpu":8,"mem":1404975109,"maxdisk":53687091200,"diskwrite":63038566400,"type":"qemu","maxmem":2147483648,"node":"cloud1","diskread":194246902,"netout":0,"cpu":0.00775131478454632,"template":0,"status":"running","id":"qemu/101","uptime":10209494},{"status":"running","uptime":2022,"id":"lxc/110","type":"lxc","maxmem":2147483648,"node":"cloud1","diskread":221560832,"netout":2434,"cpu":5.48704801232421e-05,"template":0,"mem":25923584,"vmid":110,"netin":91770,"maxcpu":2,"diskwrite":8110080,"maxdisk":8350298112,"disk":640970752,"name":"production-host"},{"vmid":111,"maxcpu":2,"netin":90730,"mem":25182208,"maxdisk":8350298112,"diskwrite":9355264,"disk":640974848,"name":"gitlab-runner-host","status":"running","id":"lxc/111","uptime":2014,"type":"lxc","maxmem":2147483648,"node":"cloud1","diskread":216449024,"template":0,"netout":1076,"cpu":0}]}
+2026/07/28 15:04:40 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc/110/status/stop HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 0
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:40 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 75
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:38 GMT
+Expires: Tue, 28 Jul 2026 08:04:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:"}
+2026/07/28 15:04:40 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:40 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 75
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:38 GMT
+Expires: Tue, 28 Jul 2026 08:04:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:"}
+2026/07/28 15:04:40 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:40 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 238
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:38 GMT
+Expires: Tue, 28 Jul 2026 08:04:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"upid":"UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:","starttime":1785225878,"pstart":1039019986,"user":"root@pam","status":"running","tokenid":"root","node":"cloud1","id":"111","pid":2372194,"type":"vzstop"}}
+2026/07/28 15:04:40 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 238
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:38 GMT
+Expires: Tue, 28 Jul 2026 08:04:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","upid":"UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:","starttime":1785225878,"pstart":1039019986,"pid":2372195,"type":"vzstop","id":"110","tokenid":"root","node":"cloud1"}}
+2026/07/28 15:04:42 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:42 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:42 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 238
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:40 GMT
+Expires: Tue, 28 Jul 2026 08:04:40 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","pid":2372194,"type":"vzstop","id":"111","user":"root@pam","status":"running","upid":"UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:","pstart":1039019986,"starttime":1785225878}}
+2026/07/28 15:04:42 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 238
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:40 GMT
+Expires: Tue, 28 Jul 2026 08:04:40 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","upid":"UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:","starttime":1785225878,"pstart":1039019986,"tokenid":"root","node":"cloud1","pid":2372195,"type":"vzstop","id":"110"}}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 256
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"vzstop","node":"cloud1","user":"root@pam","upid":"UPID:cloud1:00243262:3DEE2FD2:6A686296:vzstop:111:root@pam!root:","starttime":1785225878,"pid":2372194,"id":"111","tokenid":"root","status":"stopped","exitstatus":"OK","pstart":1039019986}}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/111/status/current HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 256
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","pid":2372195,"tokenid":"root","exitstatus":"OK","pstart":1039019986,"status":"stopped","type":"vzstop","node":"cloud1","upid":"UPID:cloud1:00243263:3DEE2FD2:6A686296:vzstop:110:root@pam!root:","starttime":1785225878,"user":"root@pam"}}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/110/status/current HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 263
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"netin":0,"uptime":0,"name":"gitlab-runner-host","maxdisk":8589934592,"maxswap":536870912,"status":"stopped","diskwrite":0,"cpu":0,"ha":{"managed":0},"vmid":111,"swap":0,"mem":0,"netout":0,"diskread":0,"cpus":2,"type":"lxc","disk":0,"maxmem":2147483648}}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+DELETE /api2/json/nodes/cloud1/lxc/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 260
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"lxc","disk":0,"maxmem":2147483648,"cpus":2,"diskwrite":0,"vmid":110,"ha":{"managed":0},"cpu":0,"swap":0,"netout":0,"diskread":0,"mem":0,"name":"production-host","maxdisk":8589934592,"uptime":0,"netin":0,"maxswap":536870912,"status":"stopped"}}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+DELETE /api2/json/nodes/cloud1/lxc/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 78
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:002432AB:3DEE3172:6A68629A:vzdestroy:111:root@pam!root:"}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:002432AB:3DEE3172:6A68629A:vzdestroy:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 244
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"111","type":"vzdestroy","pid":2372267,"node":"cloud1","tokenid":"root","starttime":1785225882,"pstart":1039020402,"upid":"UPID:cloud1:002432AB:3DEE3172:6A68629A:vzdestroy:111:root@pam!root:","status":"running","user":"root@pam"}}
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 78
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:002432AC:3DEE3173:6A68629A:vzdestroy:110:root@pam!root:"}
+2026/07/28 15:04:44 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:002432AC:3DEE3173:6A68629A:vzdestroy:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:44 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 244
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:42 GMT
+Expires: Tue, 28 Jul 2026 08:04:42 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"vzdestroy","pid":2372268,"id":"110","node":"cloud1","tokenid":"root","user":"root@pam","status":"running","starttime":1785225882,"pstart":1039020403,"upid":"UPID:cloud1:002432AC:3DEE3173:6A68629A:vzdestroy:110:root@pam!root:"}}
+2026/07/28 15:04:46 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:002432AB:3DEE3172:6A68629A:vzdestroy:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 262
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:44 GMT
+Expires: Tue, 28 Jul 2026 08:04:44 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"pid":2372267,"id":"111","tokenid":"root","status":"stopped","pstart":1039020402,"exitstatus":"OK","type":"vzdestroy","node":"cloud1","user":"root@pam","starttime":1785225882,"upid":"UPID:cloud1:002432AB:3DEE3172:6A68629A:vzdestroy:111:root@pam!root:"}}
+2026/07/28 15:04:46 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:002432AC:3DEE3173:6A68629A:vzdestroy:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:04:46 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 262
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:04:44 GMT
+Expires: Tue, 28 Jul 2026 08:04:44 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"user":"root@pam","upid":"UPID:cloud1:002432AC:3DEE3173:6A68629A:vzdestroy:110:root@pam!root:","starttime":1785225882,"type":"vzdestroy","node":"cloud1","status":"stopped","exitstatus":"OK","pstart":1039020403,"pid":2372268,"id":"110","tokenid":"root"}}
+[90mTue, 28 Jul 2026 15:05:02 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 15:05:02 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 15:05:14 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 15:05:14 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+[90mTue, 28 Jul 2026 15:05:17 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:155[0m[36m >[0m Enabling the capture of log-library logs as ithe _capturelog flag was detected
+[90mTue, 28 Jul 2026 15:05:17 +0700[0m [32mINF[0m [1mgithub.com/Telmate/terraform-provider-proxmox/proxmox/util.go:188[0m[36m >[0m Logging Started. Root Logger Set to level debug
+2026/07/28 15:05:17 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 15:05:17 [DEBUG] setting computed for "unused" from ComputedKeys
+2026/07/28 15:05:17 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:17 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:15 GMT
+Expires: Tue, 28 Jul 2026 08:05:15 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"102"}
+2026/07/28 15:05:17 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/nextid?vmid=103 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:17 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 507
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1&hostname=production-host&memory=2048&net0=ip%3D10.6.4.35%2F27%2Cname%3Deth0%2Cbridge%3Dvmbr0%2Cgw%3D10.6.4.33&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=110
+2026/07/28 15:05:17 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 14
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:15 GMT
+Expires: Tue, 28 Jul 2026 08:05:15 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"103"}
+2026/07/28 15:05:17 >>>>>>>>>> REQUEST:
+POST /api2/json/nodes/cloud1/lxc HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Content-Length: 510
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip
+
+arch=amd64&cmode=tty&console=1&cores=2&cpulimit=0&cpuunits=1024&features=nesting%3D1&hostname=gitlab-runner-host&memory=2048&net0=bridge%3Dvmbr0%2Cgw%3D10.6.4.33%2Cname%3Deth0%2Cip%3D10.6.4.36%2F27&onboot=1&ostemplate=local%3Avztmpl%2Fdebian-12-standard_12.12-1_amd64.tar.zst&password=admin123&protection=0&rootfs=local-lvm%3A8&ssh-public-keys=ssh-ed25519+AAAAC3NzaC1lZDI1NTE5AAAAIHtriEEOqb3R9KUB6e73zFNNmC0ByKPyCOuVVhMlqkJj+habbiwidagdo%40gmail.com&start=1&storage=local&swap=512&tty=2&unprivileged=1&vmid=111
+2026/07/28 15:05:17 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 77
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:15 GMT
+Expires: Tue, 28 Jul 2026 08:05:15 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:"}
+2026/07/28 15:05:17 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:17 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:15 GMT
+Expires: Tue, 28 Jul 2026 08:05:15 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","type":"vzcreate","pid":2372371,"node":"cloud1","tokenid":"root","starttime":1785225915,"pstart":1039023680,"upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","user":"root@pam","status":"running"}}
+2026/07/28 15:05:17 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Connection: close
+Content-Length: 77
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:15 GMT
+Expires: Tue, 28 Jul 2026 08:05:15 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:"}
+2026/07/28 15:05:17 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:17 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:15 GMT
+Expires: Tue, 28 Jul 2026 08:05:15 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"pstart":1039023682,"starttime":1785225915,"upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","user":"root@pam","status":"running","node":"cloud1","tokenid":"root","id":"111","type":"vzcreate","pid":2372373}}
+2026/07/28 15:05:19 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:19 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:17 GMT
+Expires: Tue, 28 Jul 2026 08:05:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"pstart":1039023680,"starttime":1785225915,"upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","user":"root@pam","status":"running","id":"110","type":"vzcreate","pid":2372371,"node":"cloud1","tokenid":"root"}}
+2026/07/28 15:05:19 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:19 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:17 GMT
+Expires: Tue, 28 Jul 2026 08:05:17 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"111","type":"vzcreate","pid":2372373,"node":"cloud1","tokenid":"root","pstart":1039023682,"starttime":1785225915,"upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","status":"running","user":"root@pam"}}
+2026/07/28 15:05:21 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:21 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:19 GMT
+Expires: Tue, 28 Jul 2026 08:05:19 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","pstart":1039023680,"starttime":1785225915,"tokenid":"root","node":"cloud1","pid":2372371,"type":"vzcreate","id":"110"}}
+2026/07/28 15:05:21 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:21 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:19 GMT
+Expires: Tue, 28 Jul 2026 08:05:19 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"pid":2372373,"type":"vzcreate","id":"111","tokenid":"root","node":"cloud1","status":"running","user":"root@pam","upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","starttime":1785225915,"pstart":1039023682}}
+2026/07/28 15:05:23 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:23 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:23 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:21 GMT
+Expires: Tue, 28 Jul 2026 08:05:21 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","pid":2372371,"type":"vzcreate","tokenid":"root","node":"cloud1","upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","starttime":1785225915,"pstart":1039023680,"user":"root@pam","status":"running"}}
+2026/07/28 15:05:23 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:21 GMT
+Expires: Tue, 28 Jul 2026 08:05:21 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","starttime":1785225915,"pstart":1039023682,"tokenid":"root","node":"cloud1","pid":2372373,"type":"vzcreate","id":"111"}}
+2026/07/28 15:05:25 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:25 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:23 GMT
+Expires: Tue, 28 Jul 2026 08:05:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","pstart":1039023680,"starttime":1785225915,"status":"running","user":"root@pam","tokenid":"root","node":"cloud1","id":"110","pid":2372371,"type":"vzcreate"}}
+2026/07/28 15:05:25 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:25 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:23 GMT
+Expires: Tue, 28 Jul 2026 08:05:23 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"node":"cloud1","tokenid":"root","type":"vzcreate","pid":2372373,"id":"111","user":"root@pam","status":"running","pstart":1039023682,"starttime":1785225915,"upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:"}}
+2026/07/28 15:05:27 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:27 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:25 GMT
+Expires: Tue, 28 Jul 2026 08:05:25 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","type":"vzcreate","pid":2372371,"node":"cloud1","tokenid":"root","pstart":1039023680,"starttime":1785225915,"upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","status":"running","user":"root@pam"}}
+2026/07/28 15:05:27 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:27 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:25 GMT
+Expires: Tue, 28 Jul 2026 08:05:25 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","pstart":1039023682,"starttime":1785225915,"user":"root@pam","status":"running","tokenid":"root","node":"cloud1","id":"111","pid":2372373,"type":"vzcreate"}}
+2026/07/28 15:05:29 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:29 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:27 GMT
+Expires: Tue, 28 Jul 2026 08:05:27 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","pid":2372371,"type":"vzcreate","id":"110","user":"root@pam","status":"running","upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","starttime":1785225915,"pstart":1039023680}}
+2026/07/28 15:05:29 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:29 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:27 GMT
+Expires: Tue, 28 Jul 2026 08:05:27 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"111","type":"vzcreate","pid":2372373,"node":"cloud1","tokenid":"root","starttime":1785225915,"pstart":1039023682,"upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","status":"running","user":"root@pam"}}
+2026/07/28 15:05:31 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:31 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:29 GMT
+Expires: Tue, 28 Jul 2026 08:05:29 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"status":"running","user":"root@pam","upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","pstart":1039023680,"starttime":1785225915,"tokenid":"root","node":"cloud1","pid":2372371,"type":"vzcreate","id":"110"}}
+2026/07/28 15:05:31 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:31 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:29 GMT
+Expires: Tue, 28 Jul 2026 08:05:29 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","pid":2372373,"type":"vzcreate","id":"111","user":"root@pam","status":"running","upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","pstart":1039023682,"starttime":1785225915}}
+2026/07/28 15:05:33 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:33 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:31 GMT
+Expires: Tue, 28 Jul 2026 08:05:31 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"id":"110","type":"vzcreate","pid":2372371,"node":"cloud1","tokenid":"root","pstart":1039023680,"starttime":1785225915,"upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","user":"root@pam","status":"running"}}
+2026/07/28 15:05:33 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:33 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:31 GMT
+Expires: Tue, 28 Jul 2026 08:05:31 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","id":"111","pid":2372373,"type":"vzcreate","upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","pstart":1039023682,"starttime":1785225915,"user":"root@pam","status":"running"}}
+2026/07/28 15:05:35 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:35 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 242
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:33 GMT
+Expires: Tue, 28 Jul 2026 08:05:33 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"tokenid":"root","node":"cloud1","id":"110","pid":2372371,"type":"vzcreate","upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","pstart":1039023680,"starttime":1785225915,"status":"running","user":"root@pam"}}
+2026/07/28 15:05:35 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:35 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 260
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:33 GMT
+Expires: Tue, 28 Jul 2026 08:05:33 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"type":"vzcreate","node":"cloud1","starttime":1785225915,"upid":"UPID:cloud1:00243315:3DEE3E42:6A6862BB:vzcreate:111:root@pam!root:","user":"root@pam","id":"111","pid":2372373,"tokenid":"root","pstart":1039023682,"exitstatus":"OK","status":"stopped"}}
+2026/07/28 15:05:35 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:35 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1125
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:33 GMT
+Expires: Tue, 28 Jul 2026 08:05:33 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"disk":0,"name":"buoy-proxy","diskwrite":64532635648,"maxdisk":53687091200,"mem":3424957420,"vmid":100,"netin":449541664,"maxcpu":4,"diskread":133999588,"cpu":0.0130821228786539,"netout":1503138,"template":0,"type":"qemu","maxmem":4294967296,"node":"cloud1","uptime":10211373,"id":"qemu/100","status":"running"},{"cpu":0.00811091618476542,"diskread":194247262,"netout":0,"template":0,"maxmem":2147483648,"type":"qemu","node":"cloud1","uptime":10209554,"id":"qemu/101","status":"running","disk":0,"name":"buoy-app","diskwrite":63039574016,"maxdisk":53687091200,"mem":1404975109,"vmid":101,"maxcpu":8,"netin":64},{"maxdisk":8589934592,"diskwrite":0,"netin":0,"maxcpu":2,"vmid":110,"mem":0,"name":"production-host","disk":0,"id":"lxc/110","uptime":0,"status":"stopped","diskread":0,"netout":0,"cpu":0,"template":0,"node":"cloud1","type":"lxc","maxmem":2147483648},{"mem":0,"vmid":111,"maxcpu":2,"netin":0,"diskwrite":0,"maxdisk":8589934592,"disk":0,"name":"gitlab-runner-host","status":"stopped","id":"lxc/111","uptime":0,"maxmem":2147483648,"type":"lxc","node":"cloud1","diskread":0,"netout":0,"cpu":0,"template":0}]}
+2026/07/28 15:05:35 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/111/config HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:35 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 432
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:33 GMT
+Expires: Tue, 28 Jul 2026 08:05:33 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"cmode":"tty","swap":512,"features":"nesting=1","cpuunits":1024,"unprivileged":1,"memory":2048,"protection":0,"net0":"name=eth0,bridge=vmbr0,gw=10.6.4.33,hwaddr=06:8F:27:2E:27:38,ip=10.6.4.36/27,type=veth","tty":2,"hostname":"gitlab-runner-host","rootfs":"local-lvm:vm-111-disk-0,size=8G","cores":2,"console":1,"digest":"1bc84940f3e74e5d8c7ba72459e6fdaa37eddae5","cpulimit":"0","onboot":1,"ostype":"debian","arch":"amd64"}}
+2026/07/28 15:05:35 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:35 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:33 GMT
+Expires: Tue, 28 Jul 2026 08:05:33 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:05:35 [DEBUG][GetJsonRetryable] Sleeping for 1 seconds before asking url /cluster/ha/resources/111
+2026/07/28 15:05:36 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:36 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:34 GMT
+Expires: Tue, 28 Jul 2026 08:05:34 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:05:36 [DEBUG][GetJsonRetryable] Sleeping for 2 seconds before asking url /cluster/ha/resources/111
+2026/07/28 15:05:37 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/tasks/UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:/status HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:37 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 260
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:35 GMT
+Expires: Tue, 28 Jul 2026 08:05:35 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"node":"cloud1","type":"vzcreate","user":"root@pam","starttime":1785225915,"upid":"UPID:cloud1:00243313:3DEE3E40:6A6862BB:vzcreate:110:root@pam!root:","tokenid":"root","pid":2372371,"id":"110","status":"stopped","pstart":1039023680,"exitstatus":"OK"}}
+2026/07/28 15:05:37 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/resources?type=vm HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:37 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 1125
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:35 GMT
+Expires: Tue, 28 Jul 2026 08:05:35 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"type":"qemu","maxmem":4294967296,"node":"cloud1","diskread":133999588,"cpu":0.0130821228786539,"netout":1503138,"template":0,"status":"running","id":"qemu/100","uptime":10211373,"disk":0,"name":"buoy-proxy","vmid":100,"netin":449541664,"maxcpu":4,"mem":3424957420,"maxdisk":53687091200,"diskwrite":64532635648},{"mem":1404975109,"vmid":101,"maxcpu":8,"netin":64,"diskwrite":63039574016,"maxdisk":53687091200,"disk":0,"name":"buoy-app","status":"running","uptime":10209554,"id":"qemu/101","type":"qemu","maxmem":2147483648,"node":"cloud1","netout":0,"diskread":194247262,"cpu":0.00811091618476542,"template":0},{"mem":0,"vmid":110,"maxcpu":2,"netin":0,"diskwrite":0,"maxdisk":8589934592,"disk":0,"name":"production-host","status":"stopped","uptime":0,"id":"lxc/110","type":"lxc","maxmem":2147483648,"node":"cloud1","diskread":0,"cpu":0,"netout":0,"template":0},{"netin":0,"maxcpu":2,"vmid":111,"mem":0,"maxdisk":8589934592,"diskwrite":0,"name":"gitlab-runner-host","disk":0,"status":"stopped","id":"lxc/111","uptime":0,"node":"cloud1","type":"lxc","maxmem":2147483648,"cpu":0,"diskread":0,"netout":0,"template":0}]}
+2026/07/28 15:05:37 >>>>>>>>>> REQUEST:
+GET /api2/json/nodes/cloud1/lxc/110/config HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:37 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 429
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:35 GMT
+Expires: Tue, 28 Jul 2026 08:05:35 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"cmode":"tty","features":"nesting=1","swap":512,"unprivileged":1,"cpuunits":1024,"tty":2,"net0":"name=eth0,bridge=vmbr0,gw=10.6.4.33,hwaddr=6E:A4:87:FB:E6:80,ip=10.6.4.35/27,type=veth","protection":0,"memory":2048,"digest":"20ee929aadce560477fc0f777205eedf31a13879","console":1,"cores":2,"rootfs":"local-lvm:vm-110-disk-0,size=8G","hostname":"production-host","arch":"amd64","onboot":1,"ostype":"debian","cpulimit":"0"}}
+2026/07/28 15:05:37 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:37 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:35 GMT
+Expires: Tue, 28 Jul 2026 08:05:35 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:05:37 [DEBUG][GetJsonRetryable] Sleeping for 1 seconds before asking url /cluster/ha/resources/110
+2026/07/28 15:05:38 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:38 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:36 GMT
+Expires: Tue, 28 Jul 2026 08:05:36 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:05:38 [DEBUG][GetJsonRetryable] Sleeping for 2 seconds before asking url /cluster/ha/resources/110
+2026/07/28 15:05:38 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/111 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:38 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:111'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:36 GMT
+Expires: Tue, 28 Jul 2026 08:05:36 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:05:38 [DEBUG][GetJsonRetryable] Sleeping for 3 seconds before asking url /cluster/ha/resources/111
+2026/07/28 15:05:40 >>>>>>>>>> REQUEST:
+GET /api2/json/cluster/ha/resources/110 HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:40 <<<<<<<<<< RESULT:
+HTTP/1.1 500 no such resource 'ct:110'
+Connection: close
+Content-Length: 13
+Cache-Control: max-age=0
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:38 GMT
+Expires: Tue, 28 Jul 2026 08:05:38 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":null}
+2026/07/28 15:05:40 [DEBUG][GetJsonRetryable] Sleeping for 3 seconds before asking url /cluster/ha/resources/110
+2026/07/28 15:05:41 [DEBUG] Container 111(gitlab-runner-host) has no HA config
+2026/07/28 15:05:41 >>>>>>>>>> REQUEST:
+GET /api2/json/pools HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:42 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 34
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:39 GMT
+Expires: Tue, 28 Jul 2026 08:05:39 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"poolid":"eksperimen"}]}
+2026/07/28 15:05:42 >>>>>>>>>> REQUEST:
+GET /api2/json/pools/eksperimen HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:42 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 23
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:39 GMT
+Expires: Tue, 28 Jul 2026 08:05:39 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"members":[]}}
+2026/07/28 15:05:43 [DEBUG] Container 110(production-host) has no HA config
+2026/07/28 15:05:43 >>>>>>>>>> REQUEST:
+GET /api2/json/pools HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:43 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 34
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:41 GMT
+Expires: Tue, 28 Jul 2026 08:05:41 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":[{"poolid":"eksperimen"}]}
+2026/07/28 15:05:43 >>>>>>>>>> REQUEST:
+GET /api2/json/pools/eksperimen HTTP/1.1
+Host: 10.6.4.50:8006
+User-Agent: Go-http-client/1.1
+Accept: application/json
+Authorization: PVEAPIToken=root@pam!root=5104802c-ae77-4814-9609-38199d7be596
+Accept-Encoding: gzip
+
+2026/07/28 15:05:43 <<<<<<<<<< RESULT:
+HTTP/1.1 200 OK
+Content-Length: 23
+Cache-Control: max-age=0
+Connection: Keep-Alive
+Content-Type: application/json;charset=UTF-8
+Date: Tue, 28 Jul 2026 08:05:41 GMT
+Expires: Tue, 28 Jul 2026 08:05:41 GMT
+Pragma: no-cache
+Server: pve-api-daemon/3.0
+
+{"data":{"members":[]}}
