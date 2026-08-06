@@ -14,3 +14,5 @@ docker_packages:
 debian_codename: "bookworm"
 
 cloudflare_tunnel_token: "eyJhIjoiNGRkNTMzNTdlNWRkMmMxZjg4YjUwZjFmZTllYWMyNzQiLCJ0IjoiZGQxYTNiNmMtMmQ5OS00ZTFiLThkYzMtY2FjNDMxYjc0NTcwIiwicyI6IlpqTTFaamhqWVdJdFpqZzFaQzAwWVRsaExXSTJNamt0TmpSaFlURmpOemhoTkRFeSJ9"
+
+gitlab_runner_token: "glrt-bqhGk-AhyVdFiAwXGCEWU2M6MQpvOjEKcDoxZW9uNTIKdDozCnU6bTljenkc.01.1o1jmqz0v"
